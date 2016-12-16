@@ -1,4 +1,4 @@
-Welcome to the EdisonVoltage wiki!
+**EdisonVoltage installation**
 
 git clone -b dev git://github.com/libxmike/EdisonVoltage.git
 
