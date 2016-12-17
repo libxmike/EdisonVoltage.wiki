@@ -7,3 +7,5 @@ make voltage_server
 make voltage
 
 make install
+
+start voltage_server as root
